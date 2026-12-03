@@ -1,0 +1,130 @@
+{
+  "config": {
+    "model": "gemini-3.1-flash-lite",
+    "k": 4,
+    "temperature": 0.7,
+    "seed": 42,
+    "num_tasks": 12
+  },
+  "totals": {
+    "total_rollouts": 48,
+    "pass_count": 46,
+    "fail_count": 2,
+    "overall_pass_rate": 0.9583
+  },
+  "task_buckets": {
+    "sft_usable_tasks_at_least_1_pass": 12,
+    "dpo_usable_tasks_both_pass_and_fail": 1,
+    "all_pass_tasks": 11,
+    "all_fail_tasks": 0
+  },
+  "by_difficulty": {
+    "easy": {
+      "runs": 4,
+      "pass": 4,
+      "fail": 0,
+      "pass_rate": 1.0
+    },
+    "medium": {
+      "runs": 16,
+      "pass": 16,
+      "fail": 0,
+      "pass_rate": 1.0
+    },
+    "hard": {
+      "runs": 28,
+      "pass": 26,
+      "fail": 2,
+      "pass_rate": 0.9286
+    }
+  },
+  "fail_reason_buckets": {
+    "[primary] Row count mismatch": 2
+  },
+  "per_task": [
+    {
+      "task_id": "T01_city_gold_count",
+      "difficulty": "easy",
+      "pass": 4,
+      "fail": 0,
+      "pass_rate": 1.0
+    },
+    {
+      "task_id": "T02_unpurchased_products",
+      "difficulty": "medium",
+      "pass": 4,
+      "fail": 0,
+      "pass_rate": 1.0
+    },
+    {
+      "task_id": "T03_customer_completed_orders",
+      "difficulty": "medium",
+      "pass": 4,
+      "fail": 0,
+      "pass_rate": 1.0
+    },
+    {
+      "task_id": "T04_gross_revenue_after_discount",
+      "difficulty": "medium",
+      "pass": 4,
+      "fail": 0,
+      "pass_rate": 1.0
+    },
+    {
+      "task_id": "T05_consecutive_month_buyers",
+      "difficulty": "hard",
+      "pass": 2,
+      "fail": 2,
+      "pass_rate": 0.5
+    },
+    {
+      "task_id": "T06_net_units_sold",
+      "difficulty": "hard",
+      "pass": 4,
+      "fail": 0,
+      "pass_rate": 1.0
+    },
+    {
+      "task_id": "T07_product_pairs_together",
+      "difficulty": "hard",
+      "pass": 4,
+      "fail": 0,
+      "pass_rate": 1.0
+    },
+    {
+      "task_id": "T08_top_product_per_category",
+      "difficulty": "hard",
+      "pass": 4,
+      "fail": 0,
+      "pass_rate": 1.0
+    },
+    {
+      "task_id": "T09_first_vs_latest_order_delta",
+      "difficulty": "hard",
+      "pass": 4,
+      "fail": 0,
+      "pass_rate": 1.0
+    },
+    {
+      "task_id": "T10_net_profit_per_tier",
+      "difficulty": "hard",
+      "pass": 4,
+      "fail": 0,
+      "pass_rate": 1.0
+    },
+    {
+      "task_id": "T11_never_returned_completed_orders",
+      "difficulty": "medium",
+      "pass": 4,
+      "fail": 0,
+      "pass_rate": 1.0
+    },
+    {
+      "task_id": "T12_above_city_return_rate",
+      "difficulty": "hard",
+      "pass": 4,
+      "fail": 0,
+      "pass_rate": 1.0
+    }
+  ]
+}

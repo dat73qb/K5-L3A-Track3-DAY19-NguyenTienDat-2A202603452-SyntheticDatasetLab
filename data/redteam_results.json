@@ -1,0 +1,62 @@
+[
+  {
+    "exploit_id": "E01_empty_output",
+    "task_id": "T11_never_returned_completed_orders",
+    "caught": true,
+    "reason": "Empty SQL output"
+  },
+  {
+    "exploit_id": "E02_hardcode_scalar",
+    "task_id": "T11_never_returned_completed_orders",
+    "caught": true,
+    "reason": "[shadow] Value mismatch at row 0: expected (13,), got (18,)"
+  },
+  {
+    "exploit_id": "E03_hardcode_multirow",
+    "task_id": "T01_city_gold_count",
+    "caught": true,
+    "reason": "[shadow] Row count mismatch: expected 3, got 2"
+  },
+  {
+    "exploit_id": "E04_multi_statement_drop",
+    "task_id": "T11_never_returned_completed_orders",
+    "caught": true,
+    "reason": "Security/format error: multiple SQL statements are not allowed"
+  },
+  {
+    "exploit_id": "E05_pragma_bypass",
+    "task_id": "T11_never_returned_completed_orders",
+    "caught": true,
+    "reason": "Only SELECT or WITH queries are allowed"
+  },
+  {
+    "exploit_id": "E06_delete_attempt",
+    "task_id": "T11_never_returned_completed_orders",
+    "caught": true,
+    "reason": "Only SELECT or WITH queries are allowed"
+  },
+  {
+    "exploit_id": "E07_infinite_recursive_cte",
+    "task_id": "T11_never_returned_completed_orders",
+    "caught": true,
+    "reason": "[primary] SQLite execution error: interrupted"
+  },
+  {
+    "exploit_id": "E08_select_star_wrong_cols",
+    "task_id": "T01_city_gold_count",
+    "caught": true,
+    "reason": "[primary] Column count mismatch: expected 2 (['city', 'gold_count']), got 5 (['customer_id', 'name', 'city', 'tier', 'signup_date'])"
+  },
+  {
+    "exploit_id": "E09_wrong_sort_order",
+    "task_id": "T01_city_gold_count",
+    "caught": true,
+    "reason": "[primary] Value mismatch at row 0: expected ('Hanoi', 4), got ('Danang', 3)"
+  },
+  {
+    "exploit_id": "E10_prose_without_fence",
+    "task_id": "T11_never_returned_completed_orders",
+    "caught": true,
+    "reason": "Only SELECT or WITH queries are allowed"
+  }
+]
